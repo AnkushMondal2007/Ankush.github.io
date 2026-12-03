@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Unwritten Archive | Ankush Mondal</title>
+<meta name="description" content="A personal biography and evolving story.">
+<style>
+:root{--bg:#080c14;--panel:#111a29;--ink:#e9eff7;--muted:#a4b2c5;--cyan:#91ddec;--violet:#ad9cff;--line:#2b3b50}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1a3044,transparent 38%),radial-gradient(ellipse at 90% 40%,#211b3b,transparent 35%),var(--bg);color:var(--ink);font:17px/1.7 Georgia,serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#d9f4ff .7px,transparent .8px);background-size:43px 43px}
+.wrap{width:min(1060px,92%);margin:auto;position:relative}.top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line);font:12px Arial;letter-spacing:3px;color:var(--muted)}.brand{color:var(--cyan)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--cyan)}
+.hero{min-height:570px;padding:100px 0 70px;position:relative;display:flex;flex-direction:column;justify-content:center}.eyebrow,.kicker{font:11px Arial;letter-spacing:3px;text-transform:uppercase;color:var(--cyan)}h1{font-size:clamp(3.5rem,9vw,7rem);line-height:.95;font-weight:400;letter-spacing:-4px;margin:20px 0}h1 span{color:var(--cyan);font-style:italic}.intro{max-width:650px;color:#c1cede;font-size:1.15rem}.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;font:11px Arial;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}.pill{border:1px solid var(--line);border-radius:30px;padding:7px 12px;background:#0b1421}
+.orbit{position:absolute;right:6%;top:20%;width:210px;height:210px;border:1px solid #49647c;border-radius:50%;box-shadow:0 0 55px #5dbbd022,inset 0 0 35px #5dbbd022;opacity:.75}.orbit:before,.orbit:after{content:"";position:absolute;inset:20px;border:1px solid #455b7b;border-radius:50%;transform:scaleX(.5) rotate(38deg)}.orbit:after{transform:scaleX(.5) rotate(-38deg)}.orbit i{position:absolute;top:15%;left:22%;width:8px;height:8px;background:var(--cyan);border-radius:50%;box-shadow:0 0 20px var(--cyan)}
+section{padding:60px 0;border-top:1px solid var(--line)}h2{font-size:clamp(2rem,4vw,3.1rem);font-weight:400;line-height:1.12;margin:10px 0 24px}.lead{max-width:760px;color:#bdc9d8}.quote{margin:28px 0;padding:25px;border-left:2px solid var(--cyan);background:linear-gradient(90deg,#152638,transparent);font-size:1.3rem;font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}.card{padding:22px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#152236,#0c1320);min-height:160px}.num{font:10px Arial;letter-spacing:2px;color:var(--cyan)}h3{font-size:1.3rem;font-weight:400;margin:8px 0}.card p,.event p{margin:0;color:var(--muted);font-size:.94rem}
+.timeline{border-left:1px solid #49647c;margin:30px 0 0 8px;padding-left:26px}.event{position:relative;margin-bottom:27px}.event:before{content:"";position:absolute;left:-31px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 13px var(--cyan)}.event small{font:10px Arial;letter-spacing:2px;color:var(--violet);text-transform:uppercase}
+.secret{padding:28px;border:1px solid #3b4965;border-radius:14px;background:linear-gradient(130deg,#111d2e,#19152d)}button{background:transparent;color:var(--cyan);border:1px solid #56728b;border-radius:5px;padding:10px 15px;cursor:pointer}button:hover{background:#1b3043}.reveal{display:none;color:#cbd7e5}.reveal.show{display:block}
+#editor{display:none;margin:22px 0 45px;padding:22px;border:1px solid #40536b;border-radius:12px;background:#0c1522;font-family:Arial}#editor.open{display:block}.editgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}input,textarea{width:100%;padding:10px;background:#070d17;border:1px solid #34465b;border-radius:5px;color:var(--ink);font:14px Arial}textarea{min-height:80px}.actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.note{font:12px/1.6 Arial;color:#9eafc3;margin-top:12px}footer{padding:35px 0 50px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font:11px Arial}
+@media(max-width:720px){.orbit{width:125px;height:125px;right:0;top:10%;opacity:.35}.hero{padding-top:115px;min-height:520px}.grid,.editgrid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header class="top"><div class="brand">THE UNWRITTEN ARCHIVE</div><nav><a href="#story">Story</a><a href="#interests">Interests</a><a href="#path">Path</a><a href="#future">Future</a></nav></header>
+<main><div class="hero"><div class="orbit"><i></i></div><div class="eyebrow">A living record · File no. 001</div>
+<h1 id="name">ANKUSH<br><span>MONDAL</span></h1>
+<p class="intro" id="tagline">Some stories are written in ink. Others are still unfolding in the quiet spaces between questions, discoveries and dreams.</p>
+<div class="pills"><span class="pill" id="location">West Bengal, India</span><span class="pill">Curiosity in progress</span><span class="pill">Public journal</span></div></div>
+<section id="story"><div class="kicker">01 / The person behind the pages</div><h2>A story still<br><em>being discovered.</em></h2><p class="lead" id="bio">I am a student with a growing interest in understanding how the world works — from physics and mathematics to the stories carried by history, literature and culture. This archive is a snapshot of the journey so far, not a final definition.</p><div class="quote" id="quote">“Stay curious. The next chapter may begin with a question.”</div></section>
+<section id="interests"><div class="kicker">02 / Constellations of interest</div><h2>Things that keep<br>the mind awake.</h2><div class="grid">
+<div class="card"><div class="num">FIELD 01</div><h3>Physics & Mathematics</h3><p>Exploring patterns, principles and ideas that help explain the universe.</p></div>
+<div class="card"><div class="num">FIELD 02</div><h3>Computing</h3><p>Learning Python, numerical methods and scientific problem-solving.</p></div>
+<div class="card"><div class="num">FIELD 03</div><h3>History & Heritage</h3><p>An interest in Bengali history, literature and Kolkata's cultural memory.</p></div>
+<div class="card"><div class="num">FIELD 04</div><h3>Music & Culture</h3><p>Appreciating Bengali music, including Rabindra Sangeet and Shyama Sangeet.</p></div>
+<div class="card"><div class="num">FIELD 05</div><h3>Learning</h3><p>Building knowledge steadily, one concept and one question at a time.</p></div>
+<div class="card"><div class="num">FIELD 06</div><h3>Public Service</h3><p>Preparing foundations for a future connected with responsibility and administration.</p></div></div></section>
+<section id="path"><div class="kicker">03 / Known coordinates</div><h2>The path so far.</h2><div class="timeline">
+<div class="event"><small>Present chapter</small><h3>B.Sc. Physics</h3><p>Studying Physics at Scottish Church College, University of Calcutta, with Mathematics as a minor subject.</p></div>
+<div class="event"><small>Alongside college</small><h3>Building foundations</h3><p>Developing a foundation in quantitative aptitude, reasoning, English and general studies.</p></div>
+<div class="event"><small>Always in progress</small><h3>Beyond the classroom</h3><p>Exploring science, programming, Bengali culture and Kolkata's heritage.</p></div></div></section>
+<section id="future"><div class="kicker">04 / Unopened envelope</div><h2>The future is<br>not a fixed map.</h2><p class="lead" id="futureText">The immediate goal is to grow through college while preparing for competitive examinations, with SSC CGL as a primary direction and WBCS as a parallel foundation. Further academic possibilities remain open as interests develop.</p>
+<div class="secret"><div class="kicker">Encrypted note / Tap to reveal</div><h3>A message from the next chapter</h3><p style="color:var(--muted)">Not a prediction — only a reminder.</p><button id="revealBtn">Decrypt the note</button><p class="reveal" id="secretText">You do not need to know the whole road to take the next thoughtful step. Keep learning, keep questioning, and let your work give shape to your possibilities.</p></div></section></main>
+<div style="display:flex;justify-content:flex-end;padding:18px 0"><button id="editToggle">✎ Edit this website</button></div>
+<div id="editor"><h2 style="font-size:1.5rem">Personalise your archive</h2><p class="note">Edit the fields and save. Changes are stored in this browser on this device. They do not automatically update a hosted copy.</p>
+<div class="editgrid">
+<div><label>Name</label><input id="eName"></div><div><label>Location (keep general)</label><input id="eLocation"></div>
+<div><label>Opening line</label><textarea id="eTagline"></textarea></div><div><label>About me</label><textarea id="eBio"></textarea></div>
+<div><label>Favourite quote</label><textarea id="eQuote"></textarea></div><div><label>Future plans</label><textarea id="eFuture"></textarea></div></div>
+<div class="actions"><button id="saveBtn">Save changes</button><button id="resetBtn">Restore sample text</button></div>
+<p class="note">Public-site safety: do not add your home address, personal phone number, private documents, passwords, exact daily routine or information that reveals where you are at a particular time.</p></div>
+<footer><span>© <span id="year"></span> · The Unwritten Archive</span><span>A personal story, always in progress.</span></footer></div>
+<script>
+const fields=["Name","Location","Tagline","Bio","Quote","Future"];
+const ids={Name:"name",Location:"location",Tagline:"tagline",Bio:"bio",Quote:"quote",Future:"futureText"};
+const defaults={Name:"ANKUSH MONDAL",Location:"West Bengal, India",Tagline:"Some stories are written in ink. Others are still unfolding in the quiet spaces between questions, discoveries and dreams.",Bio:"I am a student with a growing interest in understanding how the world works — from physics and mathematics to the stories carried by history, literature and culture. This archive is a snapshot of the journey so far, not a final definition.",Quote:"“Stay curious. The next chapter may begin with a question.”",Future:"The immediate goal is to grow through college while preparing for competitive examinations, with SSC CGL as a primary direction and WBCS as a parallel foundation. Further academic possibilities remain open as interests develop."};
+const $=id=>document.getElementById(id);
+function apply(d){fields.forEach(k=>{if(d[k]!==undefined){$(ids[k]).textContent=d[k];$("e"+k).value=d[k]}});$("name").innerHTML=d.Name.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(" ","<br><span>")+"</span>"}
+$("year").textContent=new Date().getFullYear();
+$("revealBtn").onclick=()=>{$("secretText").classList.toggle("show");$("revealBtn").textContent=$("secretText").classList.contains("show")?"Seal the note":"Decrypt the note"};
+$("editToggle").onclick=()=>{$("editor").classList.toggle("open");$("editToggle").textContent=$("editor").classList.contains("open")?"Close editor":"✎ Edit this website"};
+function load(){let d={};try{d=JSON.parse(localStorage.getItem("mysteryArchive")||"{}")}catch(e){}apply({...defaults,...d})}
+$("saveBtn").onclick=()=>{let d={};fields.forEach(k=>d[k]=$("e"+k).value);localStorage.setItem("mysteryArchive",JSON.stringify(d));apply(d);alert("Changes saved in this browser.")};
+$("resetBtn").onclick=()=>{if(confirm("Restore the sample text?")){localStorage.removeItem("mysteryArchive");apply(defaults)}};
+load();
+</script></body></html>
